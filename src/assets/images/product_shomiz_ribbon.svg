@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF5F6"/>
+  <ellipse cx="200" cy="342" rx="92" ry="12" fill="#E6D6D8" opacity="0.7"/>
+  <!-- Silk Tie-Neck Blouse (Shomiz) -->
+  <path d="M158 68 L242 68 L296 96 L318 248 L286 254 L268 148 L266 324 C222 332 178 332 134 324 L132 148 L114 254 L82 248 L104 96 Z" fill="#FFFDFD" stroke="#7A5E64" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Cuffs -->
+  <rect x="81" y="236" width="34" height="16" rx="3" fill="#F7E7EA" stroke="#7A5E64" stroke-width="1.8" transform="rotate(8 98 244)"/>
+  <rect x="285" y="236" width="34" height="16" rx="3" fill="#F7E7EA" stroke="#7A5E64" stroke-width="1.8" transform="rotate(-8 302 244)"/>
+  <!-- Tie-Neck Ribbon Bow -->
+  <path d="M174 68 C174 82 226 82 226 68" stroke="#B64D65" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 78 C176 62 154 74 166 94 C178 106 196 92 200 82 C204 92 222 106 234 94 C246 74 224 62 200 78 Z" fill="#F4CFD4" stroke="#B64D65" stroke-width="2"/>
+  <path d="M196 84 L182 156 L194 152 L200 84 L206 152 L218 156 L204 84 Z" fill="#F4CFD4" stroke="#B64D65" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Subtle Drape Lines -->
+  <path d="M168 140 C166 200 164 260 160 310" stroke="#E8D8DB" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M232 140 C234 200 236 260 240 310" stroke="#E8D8DB" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

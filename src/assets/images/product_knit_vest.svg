@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF5F6"/>
+  <ellipse cx="200" cy="342" rx="88" ry="12" fill="#E6D8D5" opacity="0.7"/>
+  <!-- Wood Hanger -->
+  <path d="M200 50 C200 40 212 36 216 44 C219 50 208 56 200 62" stroke="#4A3F3D" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M118 104 L200 64 L282 104" stroke="#B68B6B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Knit Vest Body -->
+  <path d="M138 92 L174 84 L200 146 L226 84 L262 92 C254 134 252 162 272 192 L268 320 C268 326 263 330 257 330 L143 330 C137 330 132 326 132 320 L128 192 C148 162 146 134 138 92 Z" fill="#E8DED4" stroke="#6E6056" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- V-Neck Ribbing -->
+  <path d="M174 84 L200 146 L226 84" stroke="#8C7B6E" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Bottom Ribbed Hem -->
+  <rect x="132" y="302" width="136" height="28" rx="4" fill="#D9CCC0" stroke="#6E6056" stroke-width="1.8"/>
+  <path d="M148 304 V328 M164 304 V328 M180 304 V328 M196 304 V328 M212 304 V328 M228 304 V328 M244 304 V328" stroke="#9A897C" stroke-width="1.5"/>
+  <!-- Cable Knit Texture -->
+  <path d="M172 150 C166 175 178 200 172 225 C166 250 178 275 172 296" stroke="#B7A698" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M228 150 C234 175 222 200 228 225 C234 250 222 275 228 296" stroke="#B7A698" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

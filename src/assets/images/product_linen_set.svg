@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF5F6"/>
+  <ellipse cx="200" cy="356" rx="95" ry="11" fill="#E5D6D8" opacity="0.7"/>
+  <!-- Linen Waistcoat (Top) -->
+  <path d="M148 58 L178 52 L200 94 L222 52 L252 58 L244 102 L258 178 L200 186 L142 178 L156 102 Z" fill="#F2E4E4" stroke="#6B5458" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="200" y1="94" x2="200" y2="184" stroke="#6B5458" stroke-width="1.8"/>
+  <circle cx="192" cy="112" r="3" fill="#8C5E67"/>
+  <circle cx="192" cy="134" r="3" fill="#8C5E67"/>
+  <circle cx="192" cy="156" r="3" fill="#8C5E67"/>
+  <!-- Wide-leg Linen Trousers (Bottom) -->
+  <path d="M144 190 L256 190 L276 346 L216 346 L200 248 L184 346 L124 346 Z" fill="#EAD7D8" stroke="#6B5458" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="144" y="190" width="112" height="16" rx="3" fill="#DFC7C9" stroke="#6B5458" stroke-width="1.8"/>
+  <path d="M166 214 L152 336" stroke="#BA9C9F" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M234 214 L248 336" stroke="#BA9C9F" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

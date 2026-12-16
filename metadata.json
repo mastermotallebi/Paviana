@@ -1,0 +1,8 @@
+{
+  "name": "پاویانا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی پاویانا— فروش آنلاین انواع پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

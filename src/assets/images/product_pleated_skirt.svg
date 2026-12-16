@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF5F6"/>
+  <ellipse cx="200" cy="348" rx="92" ry="12" fill="#E8D8DB" opacity="0.7"/>
+  <!-- Waistband -->
+  <rect x="148" y="64" width="104" height="16" rx="4" fill="#9D6B75" stroke="#5A3940" stroke-width="2"/>
+  <!-- Pleated Midi Skirt Silhouette -->
+  <path d="M148 80 L252 80 L292 332 C264 342 232 344 200 344 C168 344 136 342 108 332 Z" fill="#C98A95" stroke="#5A3940" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Pleat Lines -->
+  <path d="M164 80 L138 337" stroke="#8C5863" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M182 80 L168 341" stroke="#8C5863" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M200 80 L200 344" stroke="#8C5863" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M218 80 L232 341" stroke="#8C5863" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M236 80 L262 337" stroke="#8C5863" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Highlight sheen -->
+  <path d="M172 95 L155 320" stroke="#F4CFD4" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  <path d="M210 95 L220 320" stroke="#F4CFD4" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+</svg>
